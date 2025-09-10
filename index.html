@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link rel="icon" type="image/png" href="./Recursos/tk.png" />
+    <title>Tienda TM Kaoos</title>
+</head>
+<body>
+<header>
+    <h1>TM Kaoos - Tienda de Zapatillas</h1>
+    <p>Tu destino para las mejores zapatillas en colores rojo, negro y blanco</p>
+</header>
+
+<button onclick="document.body.style.backgroundColor='#111'">Cambiar fondo</button>
+
+<nav class="menu">
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li class="submenu">
+            <a href="#">Colección</a>
+            <ul class="submenu-list">
+                <li><a href="#" onclick="filtrarMarca('Nike')">Nike</a></li>
+                <li><a href="#" onclick="filtrarMarca('Addidas')">Addidas</a></li>
+                <li><a href="#" onclick="filtrarMarca('Vans')">Vans</a></li>
+                <li><a href="#" onclick="mostrarTodas()">Todas</a></li>
+            </ul>
+        </li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#" onclick="mostrarRegistro()">Registrarse</a></li>
+    </ul>
+</nav>
+
+<main class="contenido">
+    <section class="productos">
+        <h2>Oferta Kaootica</h2>
+        <div class="DESDE EL KAOOS VIENE ESTA OFERTA">
+            <img src="./Recursos/Nike1.jpg" alt="Zapatillas Nike Retro 4" />
+            <img src="./Recursos/bolsa de zapatillas nike.jpg" alt="Bolsa Nike" />
+            <img src="./Recursos/meddas nike.jpg" alt="Medias Nike" />
+            <p class="Nada mas y nada menos quu Nada Mas">
+                ¡Compra 1 par de Nike Jordan Retro 4 y llévate una bolsa y medias Nike totalmente gratis! Oferta válida hasta agotar existencias.
+            </p>  
+        </div>
+        <article class="producto Nike">
+            <img src="./Recursos/Nike 2.png" alt="Jordan retro 4" />
+            <h3>Nike Jordan Retro 4</h3>
+            <p>Blanco y rojo, para revalsar de flow en las canchas.</p>
+            <p class="precio">$30.000</p>
+            <button class="agregar-carrito" data-nombre="Nike Jordan Retro 4" data-precio="30000">Agregar al carrito</button>
+        </article>
+        <article class="producto Nike">
+            <img src="./Recursos/Nike 3.jpeg" alt="Jordan retro 4" />
+            <h3>Nike Jordan Retro 4</h3>
+            <p>Blanco y rojo, para revalsar de flow en las canchas.</p>
+            <p class="precio">$30.000</p>
+            <button class="agregar-carrito" data-nombre="Nike Jordan Retro 4" data-precio="30000">Agregar al carrito</button>
+        </article>
+        <article class="producto Nike">
+            <img src="./Recursos/Nike 4.jpg" alt="Jordan retro 4" />
+            <h3>Nike Jordan Retro 4</h3>
+            <p>Blanco y rojo, para revalsar de flow en las canchas.</p>
+            <p class="precio">$30.000</p>
+            <button class="agregar-carrito" data-nombre="Nike Jordan Retro 4" data-precio="30000">Agregar al carrito</button>
+        </article>
+        <article class="producto Nike">
+            <img src="./Recursos/Nike 5.webp" alt="Jordan retro 4" />
+            <h3>Nike Jordan Retro 4</h3>
+            <p>Blanco y rojo, para revalsar de flow en las canchas.</p>
+            <p class="precio">$30.000</p>
+            <button class="agregar-carrito" data-nombre="Nike Jordan Retro 4" data-precio="30000">Agregar al carrito</button>
+        </article>
+        <article class="producto Addidas">
+            <img src="./Recursos/Adidas 1.jpeg" alt="Zapatillas Addidas Clásicas" />
+            <h3>Addidas Clásicas</h3>
+            <p>Ideales para cualquier ocasión. Rojo, negro y blanco.</p>
+            <p class="precio">$25.000</p>
+            <button class="agregar-carrito" data-nombre="Addidas Clásicas" data-precio="25000">Agregar al carrito</button>
+        </article>
+        <article class="producto Addidas">
+            <img src="./Recursos/Adidas 2.webp" alt="Addidas Urbanas" />
+            <h3>Addidas Urbanas</h3>
+            <p>Comodidad y estilo para todos los días.</p>
+            <p class="precio">$25.000</p>
+            <button class="agregar-carrito" data-nombre="Addidas Urbanas" data-precio="25000">Agregar al carrito</button>
+        </article>
+        <article class="producto Addidas">
+            <img src="./Recursos/Adidas 3.webp" alt="Addidas Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+            <article class="producto Addidas">
+            <img src="./Recursos/Adidas 4.webp" alt="Addidas Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+                    <article class="producto Addidas">
+            <img src="./Recursos/Adidas 5.webp" alt="Addidas Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+      
+        <article class="producto Vans">
+            <img src="./Recursos/Vans 1.webp" alt="Zapatillas Vans Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+        <article class="producto Vans">
+            <img src="./Recursos/Vans 2.jpg" alt="Zapatillas Vans Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+                <article class="producto Vans">
+            <img src="./Recursos/Vans 3.png" alt="Zapatillas Vans Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+            <article class="producto Vans">
+            <img src="./Recursos/Vans 4.webp" alt="Zapatillas Vans Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+                <article class="producto Vans">
+            <img src="./Recursos/Vans 5.webp" alt="Zapatillas Vans Urbanas" />
+            <h3>Vans Urbanas</h3>
+            <p>Estilo y comodidad para el día a día.</p>
+            <p class="precio">$28.000</p>
+            <button class="agregar-carrito" data-nombre="Vans Urbanas" data-precio="28000">Agregar al carrito</button>
+        </article>
+           
+           
+    </section>
+
+    <aside>
+        <h3>Carrito de compras</h3>
+        <ul id="carrito-lista"></ul>
+        <p id="carrito-total">Total: $0</p>
+        <button id="vaciar-carrito">Vaciar carrito</button>
+<button id="comprar-carrito">Comprar</button>
+<div id="form-compra" style="display:none; margin-top:15px;">
+    <h4>Finalizar compra</h4>
+    <form id="compra-form">
+        <label>Método de pago:</label>
+        <select name="metodo" required>
+            <option value="">Selecciona...</option>
+            <option value="Efectivo">Efectivo</option>
+            <option value="Tarjeta">Tarjeta</option>
+            <option value="Transferencia">Transferencia</option>
+        </select>
+    <div id="opciones-pago"></div>
+    <label>Nombre completo:</label>
+    <input type="text" name="nombre" required>
+    <label>DNI:</label>
+    <input type="text" name="dni" required>
+    <label>Dirección:</label>
+    <input type="text" name="direccion" required>
+    <button type="submit" id="terminar-compra">Terminar compra</button>
+    </form>
+</div>
+<div id="compra-exito" style="display:none; color:green; margin-top:10px;">
+    ¡Su compra fue realizada con éxito!
+</div>
+        <hr>
+        <h3>Registrarse</h3>
+        <form class="form-usuario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="contraseña">contraseña:</label>
+            <textarea id="contraseña" name="contraseña"></textarea>
+        </form>
+    </aside>
+</main>
+
+<footer>
+    <h5>&copy; TM Kaoos - Todos los derechos reservados</h5>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- ...existing code... -->
+
+<!-- ...existing code... -->

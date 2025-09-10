@@ -1,0 +1,228 @@
+:root {
+    --color-primario: #f20000;
+    --color-secundario: #000000;
+    --color-fondo: #807676;
+    --color-texto: #970000;
+    --color-button: #131313;
+    --color-button-hover: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: auto;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+header {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background-color: var(--color-primario);
+    padding: 10px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.menu ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.submenu-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--color-primario);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 160px;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.submenu:hover .submenu-list {
+    display: block;
+}
+
+.submenu-list li a {
+    padding: 10px 15px;
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.submenu-list li a:hover {
+    background-color: var(--color-button-hover);
+}
+
+.contenido {
+    display: flex;
+    margin: 20px;
+}
+
+section.productos {
+    flex: 3;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+aside {
+    flex: 1;
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    padding: 20px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    text-align: center;
+    padding: 10px 0;
+}
+
+.form-usuario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-usuario label,
+.form-usuario input,
+.form-usuario textarea {
+    width: 100%;
+}
+
+button {
+    background-color: var(--color-button);
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--color-button-hover);
+    color: var(--color-primario);
+}
+
+/* Productos */
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.producto {
+    background-color: #111;
+    border: 1px solid var(--color-primario);
+    border-radius: 8px;
+    padding: 10px;
+    width: calc(33.333% - 20px);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.producto img,
+.DESDE\ EL\ KAOOS\ VIENE\ ESTA\ OFERTA img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+}
+
+.precio {
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+/* Carrito de compras */
+#carrito-lista {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 10px;
+}
+#carrito-lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: #fff;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+#carrito-lista button {
+    background: var(--color-primario);
+    color: #fff;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+#carrito-total {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+#vaciar-carrito {
+    background: var(--color-primario);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+#form-compra form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+#form-compra input, #form-compra select {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+#terminar-compra {
+    background: var(--color-primario);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 8px;
+}
